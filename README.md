@@ -136,6 +136,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [KernelShift](2026/2611.29590-kernelshift/) (arXiv:2611.29590) | "Prefill gain persists across micro-batch sizes" vs Llama 0.989 at micro-batch 64 in Table 19; one configuration with three Llama values | [Authors explained](https://github.com/cmu-l3/kernel-shift/issues/1): 0.99 is real (4 rows per thread); text to be restated; separate runs |
 | [SIA](2026/2611.33894-sia/) (arXiv:2611.33894) | User study: 160 trials, but 65.4% and 30.1% are not k / 160 | [Asked the authors](https://github.com/alimohammadiamirhossein/selective-image-analogy/issues/2) |
 | [LookAnything](2026/2611.32351-lookanything/) (arXiv:2611.32351) | Table 3: Gaze-LLE (ViT-L) Avg. AUC 0.929 vs row mean 0.933; Recasens and Lian identical on VAT and ChildPlay | [Asked the authors](https://github.com/Look-Anything/LookAnything/issues/2) |
+| [Model Carving](2026/2611.27962-model-carving/) (arXiv:2611.27962) | Mod-add "passes with 99%" and "different seeds keep different sublayers" vs Table 19: seed 2 at 0.764, seeds 1 and 2 identical | [Asked the authors](https://github.com/KadenZheng/model-carving/issues/1) |
 
 ## How each audit works
 
