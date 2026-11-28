@@ -27,3 +27,5 @@ The script downloads arXiv 2611.29590v1, checks its hash, and quotes the claim a
 ## Status
 
 [Asked the authors](https://github.com/cmu-l3/kernel-shift/issues/1) on 2026-11-29.
+
+The authors replied on 2026-11-29 and closed the issue: re-measured, micro-batch 64 gives 0.99 again. At 16 threads each thread runs the kernel on only 4 rows while still reading the full weights, so the gain disappears; App. E.1 will be restated. For Llama-3.1-8B the three cells come from separate runs of the same setting (5 repetitions for the main table, 3 for the sweeps).
