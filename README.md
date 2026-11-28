@@ -134,6 +134,8 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [EarthRecord](2026/2611.12934-earthrecord/) (arXiv:2611.12934) | Table 11: Opus 5.5 abstains in 35 of 36 insufficient-evidence runs; the released runs have 0 of 1,518 | [Asked the authors](https://github.com/ranranrannervous/EarthRecord/issues/1) |
 | [Collaborative Intelligence](2026/2611.02633-collaborative-intelligence/) (arXiv:2611.02633) | "Every model runs on all 240 tasks", but the released cards exclude provider-refused tasks, e.g. Claude Fable 5.1 scored on 192 | [Asked the authors](https://github.com/zou-group/collaborative-intelligence/issues/2) |
 | [KernelShift](2026/2611.29590-kernelshift/) (arXiv:2611.29590) | "Prefill gain persists across micro-batch sizes" vs Llama 0.989 at micro-batch 64 in Table 19; one configuration with three Llama values | [Asked the authors](https://github.com/cmu-l3/kernel-shift/issues/1) |
+| [SIA](2026/2611.33894-sia/) (arXiv:2611.33894) | User study: 160 trials, but 65.4% and 30.1% are not k / 160 | [Asked the authors](https://github.com/alimohammadiamirhossein/selective-image-analogy/issues/2) |
+| [LookAnything](2026/2611.32351-lookanything/) (arXiv:2611.32351) | Table 3: Gaze-LLE (ViT-L) Avg. AUC 0.929 vs row mean 0.933; Recasens and Lian identical on VAT and ChildPlay | [Asked the authors](https://github.com/Look-Anything/LookAnything/issues/2) |
 
 ## How each audit works
 
