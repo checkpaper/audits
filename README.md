@@ -139,6 +139,8 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [Model Carving](2026/2611.27962-model-carving/) (arXiv:2611.27962) | Mod-add "passes with 99%" and "different seeds keep different sublayers" vs Table 19: seed 2 at 0.764, seeds 1 and 2 identical | [Asked the authors](https://github.com/KadenZheng/model-carving/issues/1) |
 | [3D CoCa v3](2026/2611.33835-3dcoca-v3/) (arXiv:2611.33835) | Table 5: MSG raises single- and multi-hop accuracy but All falls 62.89 to 62.62; weighted mean gives 63.62 | [Asked the authors](https://github.com/AIGeeksGroup/3DCoCav3/issues/2) |
 | [Radev](2026/2611.32993-radev/) (arXiv:2611.32993) | 16% margin over the closed-source model vs 32.6 in Table 2; "one to two orders of magnitude" ECE gain vs 1-3.5x in Table 1; OOD 2,055 vs 2,807 in README | [Asked the authors](https://github.com/juntaoJianggavin/Radev/issues/2) |
+| [Foresight Forcing](2026/2611.30963-foresight-forcing/) (arXiv:2611.30963) | Table 5 size sorting 96.2 and 97.7 are not k / 225 (15 trials × 15 blocks) | [Asked the authors](https://github.com/anson2333/ForesightForcing/issues/2) |
+| [HEP-Ex-Bench](2026/2611.28194-hep-ex-bench/) (arXiv:2611.28194) | JetCalib uses 10 sealed worlds (Sec. 5) vs 32 (App. B.5, E.4); pull of 3 costs 4 vs "about 4.5" | [Asked the authors](https://github.com/hep-ex-bench/hep-ex-bench/issues/4) |
 
 ## How each audit works
 
