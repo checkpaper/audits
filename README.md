@@ -138,6 +138,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [LookAnything](2026/2611.32351-lookanything/) (arXiv:2611.32351) | Table 3: Gaze-LLE (ViT-L) Avg. AUC 0.929 vs row mean 0.933; Recasens and Lian identical on VAT and ChildPlay | [Asked the authors](https://github.com/Look-Anything/LookAnything/issues/2) |
 | [Model Carving](2026/2611.27962-model-carving/) (arXiv:2611.27962) | Mod-add "passes with 99%" and "different seeds keep different sublayers" vs Table 19: seed 2 at 0.764, seeds 1 and 2 identical | [Asked the authors](https://github.com/KadenZheng/model-carving/issues/1) |
 | [3D CoCa v3](2026/2611.33835-3dcoca-v3/) (arXiv:2611.33835) | Table 5: MSG raises single- and multi-hop accuracy but All falls 62.89 to 62.62; weighted mean gives 63.62 | [Asked the authors](https://github.com/AIGeeksGroup/3DCoCav3/issues/2) |
+| [Radev](2026/2611.32993-radev/) (arXiv:2611.32993) | 16% margin over the closed-source model vs 32.6 in Table 2; "one to two orders of magnitude" ECE gain vs 1-3.5x in Table 1; OOD 2,055 vs 2,807 in README | [Asked the authors](https://github.com/juntaoJianggavin/Radev/issues/2) |
 
 ## How each audit works
 
