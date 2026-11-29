@@ -27,3 +27,5 @@ The script downloads arXiv 2611.27973v1, checks its hash, quotes the passages ab
 ## Status
 
 [Asked the authors](https://github.com/Clare-Nie/MemOnce/issues/2) on 2026-11-27.
+
+The authors replied on 2026-11-29: the main-text comparison is meant against the GDN baseline (MemOnce's default linear block), and the Sec. 4.2 wording will be updated with a cross-reference to Table 15. The 600M r = 8 row in Table 11 was a typo and is fixed in their updated draft.
