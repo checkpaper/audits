@@ -26,4 +26,4 @@ The script downloads arXiv 2611.36564v1, checks its hash, quotes the two table r
 
 ## Status
 
-Asked the authors on 2026-12-01.
+[Asked the authors](https://github.com/WeichenFan/LEAP/issues/2) on 2026-12-01.

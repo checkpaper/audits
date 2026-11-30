@@ -26,4 +26,4 @@ The script downloads arXiv 2611.34703v1, checks its hash, quotes the protocol an
 
 ## Status
 
-Asked the authors on 2026-12-01.
+[Asked the authors](https://github.com/LiberCoders/Maco-RL/issues/2) on 2026-12-01.
