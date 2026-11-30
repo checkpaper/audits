@@ -25,4 +25,4 @@ The script downloads arXiv 2611.30963v1, checks its hash, quotes the protocol an
 
 ## Status
 
-[Asked the authors](https://github.com/anson2333/ForesightForcing/issues/2) on 2026-11-30.
+[Asked the authors](https://github.com/anson2333/ForesightForcing/issues/2) on 2026-11-30. The authors confirmed the same day: the two cells were recorded before evaluation finished and should read F² 217/225 = 96.4 and π0.5 220/225 = 97.8; the averages already used the final values. They will correct it in an updated arXiv version.
