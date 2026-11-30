@@ -26,4 +26,4 @@ The script downloads arXiv 2611.35782v1, checks its hash, quotes Table S5 and th
 
 ## Status
 
-Asked the authors on 2026-12-01.
+[Asked the authors](https://github.com/YeyingLab/MaLiang/issues/1) on 2026-12-01.
