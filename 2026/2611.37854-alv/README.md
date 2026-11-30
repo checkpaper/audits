@@ -38,4 +38,4 @@ The script downloads arXiv 2611.37854v1, checks its hash, quotes the definitions
 
 ## Status
 
-Asked the authors on 2026-12-01.
+[Asked the authors](https://github.com/GalaxyGeneralRobotics/ALV/issues/1) on 2026-12-01.
