@@ -37,4 +37,4 @@ The script downloads arXiv 2611.25214v1, checks its hash, quotes each cell and r
 
 ## Status
 
-Not yet raised with the authors.
+[Asked the authors](https://github.com/tianyi-lab/EpiCompass/issues/2) on 2026-12-01.
