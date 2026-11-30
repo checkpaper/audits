@@ -29,4 +29,4 @@ The script downloads arXiv 2611.24578v1, checks its hash, quotes the protocol an
 
 ## Status
 
-[Asked the authors](https://github.com/beita6969/BaseRSI/issues/1) on 2026-12-01.
+[Asked the authors](https://github.com/beita6969/BaseRSI/issues/1) on 2026-12-01. The issue was deleted from the repository the same day, without a reply. The question also stands on the [Hugging Face paper page](https://huggingface.co/papers/2611.24578).
