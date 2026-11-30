@@ -30,4 +30,4 @@ The script downloads arXiv 2611.30025v1 and the three code files at commit `3bb6
 
 ## Status
 
-Not yet raised with the authors.
+[Asked the authors](https://github.com/yumakemore/DAWIN/issues/1) on 2026-12-01.
