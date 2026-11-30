@@ -34,4 +34,4 @@ The script downloads arXiv 2611.35786v1, checks its hash, quotes every OSWorld-G
 
 ## Status
 
-Not yet raised with the authors.
+[Asked the authors](https://github.com/XD111ds/GUI-JEV-REPO/issues/2) on 2026-12-01.

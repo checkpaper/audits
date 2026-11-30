@@ -149,7 +149,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [HEP-Ex-Bench](2026/2611.28194-hep-ex-bench/) (arXiv:2611.28194) | JetCalib uses 10 sealed worlds (Sec. 5) vs 32 (App. B.5, E.4); pull of 3 costs 4 vs "about 4.5" | [Asked the authors](https://github.com/hep-ex-bench/hep-ex-bench/issues/4) |
 | [CUA-SEE](2026/2611.30962-cua-see/) (arXiv:2611.30962) | Fig. 1 R0 baseline 79.8 / 19.3 steps (-32.3 pts, +103%) vs Table 2 means 77.6 / 19.52 (-30.1, +101%) | [Asked on Hugging Face](https://huggingface.co/papers/2611.30962) |
 | [Target-Part PO](2026/2611.30472-target-part-po/) (arXiv:2611.30472) | Table 1 2–8 averages imply a 5–8 weight of 0.40, not the stated 65/200 | [Asked on Hugging Face](https://huggingface.co/papers/2611.30472) |
-| [GUI-JEV](2026/2611.35786-gui-jev/) (arXiv:2611.35786) | OSWorld-G 75.58 (GUI-JEV) and 65.72 (GUI-Owl-1.5-32B) are not k/564, while the other 15 values in the column fit 564 items | Not yet raised |
+| [GUI-JEV](2026/2611.35786-gui-jev/) (arXiv:2611.35786) | OSWorld-G 75.58 (GUI-JEV) and 65.72 (GUI-Owl-1.5-32B) are not k/564, while the other 15 values in the column fit 564 items | [Asked the authors](https://github.com/XD111ds/GUI-JEV-REPO/issues/2) |
 
 ## How each audit works
 
