@@ -27,7 +27,7 @@ The script downloads arXiv 2611.36464v1 and checks its hash, quotes the two stat
 
 ## Status
 
-Asking the authors, started 2026-12-02.
+[Asked the authors](https://github.com/NJU-LINK/EmbodiedExploreGym/issues/1) on 2026-12-02, also on [Hugging Face](https://huggingface.co/papers/2611.36464).
 
 ## Author response
 
