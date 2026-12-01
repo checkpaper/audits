@@ -27,3 +27,7 @@ The script downloads arXiv 2611.32351v1, checks its hash, quotes the Table 3 row
 ## Status
 
 [Asked the authors](https://github.com/Look-Anything/LookAnything/issues/2) on 2026-11-29.
+
+## Author response
+
+2026-12-01, [authors on GitHub](https://github.com/Look-Anything/LookAnything/issues/2#issuecomment-7306564753): clarified in the paper. [arXiv v2](https://arxiv.org/abs/2611.32351v2) (sha256 `64bb237d…efcb`) fixes both points: Gaze-LLE (ViT-L) Avg. AUC is now 0.933, and Lian et al. has its own VAT (0.157 / 0.883) and ChildPlay (0.167 / 0.908) values, with Avg. AUC 0.884 matching the row. `verify.py` checks v1.
