@@ -29,3 +29,5 @@ The script downloads arXiv 2611.29969v1 and the three code files at commit `1243
 ## Status
 
 [Asked the authors](https://github.com/xiaoqian-UQ/CARE-3D/issues/1) on 2026-12-01.
+
+The authors replied on 2026-12-01: (1) the step-200 anneal is leftover ablation code that was not used in the paper runs; the main CARE-3D training log shows coverage_num = 2 (48 coverage and 144 free rollouts per step) at every logged step, and the K = 2 tool-selection baselines in Table 3 were launched with `SCENECOT_GCS_COVERAGE_ANNEAL_NUM=2`. (2) The code is the rule used for all reported runs and the paper simplifies it: unused tools always get coverage slots first, and only remaining slots are drawn without replacement with weight 1/(count + 1); when at least two tools are unused, this is exactly the two least-used tools. We asked whether the K = 4 row also ran without the anneal.

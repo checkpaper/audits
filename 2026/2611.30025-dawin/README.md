@@ -33,3 +33,5 @@ The script downloads arXiv 2611.30025v1 and the three code files at commit `3bb6
 [Asked the authors](https://github.com/yumakemore/DAWIN/issues/1) on 2026-12-01.
 
 The authors replied on 2026-12-01: the v1 and v2 Table 2 runs for PhysioNet-2012 and ETH/UCY + JAAD used the built-in synthetic generators, because the runners had no data-root option (this also explains the 1.0000 validation AUROC). HalfCheetah-v5, Hopper-v5 and Reacher-v5 ran live MuJoCo rollouts, while Walker2d-v5 hit the line 203 guard left from early testing and used the analytic system. Repository v1.0.6 will add `--data-root`, remove the Walker2d-v5 guard and log any fallback to generated data; arXiv v3 will state this and add runs on the external datasets.
+
+Update 2026-12-01: [v1.0.6](https://github.com/yumakemore/DAWIN/releases/tag/v1.0.6) adds `--data-root` and `--strict-real-data` (fail instead of falling back to generated data), removes the Walker2d-v5 bypass, and records the data source in every results file. arXiv v3 is pending.
