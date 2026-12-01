@@ -158,6 +158,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [EmbodiedExploreGym](2026/2611.36464-embodiedexploregym/) (arXiv:2611.36464) | Paper: 1,448 subtasks, mean 4.72; released annotations used by the SCR scorer: 1,383, mean 4.50, and the repo check asserts 1,383 | Fixed: release updated to 1,448 ([issue](https://github.com/NJU-LINK/EmbodiedExploreGym/issues/1)) |
 | [MarrBench](2026/2611.38006-marrbench/) (arXiv:2611.38006) | Sec. 4.3: 22,680 steps and 28,131 views over 540 runs; Table 4 means over the same runs give 24,106 and 30,132 | [Asked the authors](https://github.com/OceanMind-Lab/MarrBench/issues/1) |
 | [LiT](2026/2611.41224-lit/) (arXiv:2611.41224) | Repo: Qwen3-8B TRACE rates "used test OP" (paper: validation); 11 of 21 RL rows in the repo's table differ from Table 4, and with them LiT is not best for Qwen3-8B GRPO | Asked by email |
+| [CoFrGeNet-FNG](2026/2611.26835-cofrgenet-fng/) (arXiv:2611.26835) | All 16 GLUE mean ± SD cells for the new FNG model equal the earlier paper's CoFrGeNet-F; the paper says its CoFrGeNet-F matches them. WNLI means are not five-run averages on 71 items | Asking the authors |
 
 ## How each audit works
 
