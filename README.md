@@ -155,6 +155,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [TRumut tandem repeat calls](2026/biorxiv-2026.11.23.762899-trumut/) (bioRxiv 2026.11.23.762899) | Stated minimum offset is 8 bp for all calls; deposited tumor-normal and panel calls (30,142) have none at 8–9 bp but 247–904 at 10 bp, while trio calls do | Asked by email |
 | [CARE-3D](2026/2611.29969-care-3d/) (arXiv:2611.29969) | Paper: 6 free + 2 coverage rollouts, two least-used tools; released defaults drop to 1 coverage rollout from step 200 (K = 4 too) and draw tools by weighted random choice | Authors: anneal not used in paper runs (log shows 6 + 2); code is the actual selection rule ([issue](https://github.com/xiaoqian-UQ/CARE-3D/issues/1)) |
 | [Polytropos](2026/2611.29355-polytropos/) (arXiv:2611.29355) | All seven Table 9 / App. H case passages occur only in Claude Haiku 4.5 descriptions, a model below the 90% admission bar and not among the five evaluated | Asked by email |
+| [EmbodiedExploreGym](2026/2611.36464-embodiedexploregym/) (arXiv:2611.36464) | Paper: 1,448 subtasks, mean 4.72; released annotations used by the SCR scorer: 1,383, mean 4.50, and the repo check asserts 1,383 | Asking the authors |
 
 ## How each audit works
 
