@@ -27,7 +27,7 @@ The script downloads both PDFs, checks their hashes, reads every mean±SD cell o
 
 ## Status
 
-[Asked the authors](ISSUE_URL) on 2026-12-02, also on [Hugging Face](https://huggingface.co/papers/2611.40408).
+[Asked the authors](https://github.com/namespace-ERI/FrontierSD/issues/2) on 2026-12-02, also on [Hugging Face](https://huggingface.co/papers/2611.40408).
 
 ## Author response
 
