@@ -29,7 +29,7 @@ The script downloads both arXiv versions, checks their hashes, quotes the claims
 
 ## Status
 
-Asking the authors, started 2026-12-02.
+[Asked the authors](https://github.com/IBM/CoFrNets/issues/5) on 2026-12-02, also on [Hugging Face](https://huggingface.co/papers/2611.26835).
 
 ## Author response
 
