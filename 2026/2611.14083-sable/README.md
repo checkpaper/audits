@@ -25,6 +25,8 @@ The script downloads arXiv 2611.14083v1, checks its hash, quotes the claim and T
 
 ## Status
 
-Answered. [Asked the authors](https://github.com/moonmath-ai/Sable/issues/2) on 2026-11-22.
+Fixed in [arXiv v2](https://arxiv.org/abs/2611.14083v2). [Asked the authors](https://github.com/moonmath-ai/Sable/issues/2) on 2026-11-22.
 
 An author (Tomer-Solberg) replied on 2026-11-23 that the sentence on p. 32 is wrong: no measurement supports the 25%, which came closest to an earlier Nsight profile (8-layer, 16K proof, before the reduction) where the three rebuild passes took 26% of the time. Table 10 is the direct measurement (8.2 / 11.5 / 12.5% saved). v2 will state those figures. Our issue had swapped the 4×4K and 16K labels; the percentages were right.
+
+Update 2026-12-01: [the author closed the issue](https://github.com/moonmath-ai/Sable/issues/2#issuecomment-7310478512). arXiv v2 (sha256 `34cfc35c…29a8`) p. 32 now reads "removing them saved 8.2%, 11.5% and 12.5% of the proving time at the three shapes (Table 10)"; the 25% is gone. `verify.py` checks v1.
