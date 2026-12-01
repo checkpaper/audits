@@ -5,7 +5,7 @@ The paper evaluates five description models, admitted from fifteen because more 
 ## Paper
 
 - Title: Polytropos: What Do Vision-Language Model Descriptions Make of a Cultural Object?
-- arXiv: [2611.29355v1](https://arxiv.org/abs/2611.29355v1) (the version checked, sha256 `c677ebd1…58f`)
+- arXiv: [2611.29355v1](https://arxiv.org/abs/2611.29355v1) (the version checked, sha256 `c677ebd1…b58f`)
 - Hugging Face: [papers/2611.29355](https://huggingface.co/papers/2611.29355)
 - Data: [Carolyn-Jiang/Culture-Ground-Description](https://huggingface.co/datasets/Carolyn-Jiang/Culture-Ground-Description) at revision `52901ff` (files pinned by sha256)
 - CheckPaper report: [checkpaper.app/r/r6qe7hwaq5](https://checkpaper.app/r/r6qe7hwaq5)
@@ -35,4 +35,4 @@ The script downloads arXiv 2611.29355v1, the fifteen description files and the 3
 
 ## Status
 
-Not yet raised with the authors.
+Asked the corresponding author by email on 2026-12-01.
