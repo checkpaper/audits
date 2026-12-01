@@ -153,6 +153,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [EpiCompass](2026/2611.25214-epicompass/) (arXiv:2611.25214) | Table 4 last row equals ReAct to every digit on DiscoverPhysics and Chem but not on NewtonBench; Table 3 61.6 not k/108; Fig. 5 15.7% not k/243 | [Asked the authors](https://github.com/tianyi-lab/EpiCompass/issues/2) |
 | [DAWIN](2026/2611.30025-dawin/) (arXiv:2611.30025) | Released runner never passes a data location, so PhysioNet-2012 and ETH/UCY + JAAD load synthetic fallbacks and Walker2d-v5 an analytic system; the paper names only two synthetic tasks | Authors confirmed synthetic data for these runs; fix and arXiv v3 coming ([issue](https://github.com/yumakemore/DAWIN/issues/1)) |
 | [TRumut tandem repeat calls](2026/biorxiv-2026.11.23.762899-trumut/) (bioRxiv 2026.11.23.762899) | Stated minimum offset is 8 bp for all calls; deposited tumor-normal and panel calls (30,142) have none at 8–9 bp but 247–904 at 10 bp, while trio calls do | Asked by email |
+| [CARE-3D](2026/2611.29969-care-3d/) (arXiv:2611.29969) | Paper: 6 free + 2 coverage rollouts, two least-used tools; released defaults drop to 1 coverage rollout from step 200 (K = 4 too) and draw tools by weighted random choice | Not yet raised |
 
 ## How each audit works
 
