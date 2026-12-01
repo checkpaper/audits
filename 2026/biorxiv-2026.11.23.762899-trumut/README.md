@@ -34,4 +34,4 @@ The script checks the PDF hash, quotes the threshold statements, downloads the f
 
 ## Status
 
-Not yet raised with the authors.
+Asked the corresponding author by email on 2026-12-01.

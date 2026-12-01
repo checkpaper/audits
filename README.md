@@ -152,7 +152,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [GUI-JEV](2026/2611.35786-gui-jev/) (arXiv:2611.35786) | OSWorld-G 75.58 (GUI-JEV) and 65.72 (GUI-Owl-1.5-32B) are not k/564, while the other 15 values in the column fit 564 items | [Asked the authors](https://github.com/XD111ds/GUI-JEV-REPO/issues/2) |
 | [EpiCompass](2026/2611.25214-epicompass/) (arXiv:2611.25214) | Table 4 last row equals ReAct to every digit on DiscoverPhysics and Chem but not on NewtonBench; Table 3 61.6 not k/108; Fig. 5 15.7% not k/243 | [Asked the authors](https://github.com/tianyi-lab/EpiCompass/issues/2) |
 | [DAWIN](2026/2611.30025-dawin/) (arXiv:2611.30025) | Released runner never passes a data location, so PhysioNet-2012 and ETH/UCY + JAAD load synthetic fallbacks and Walker2d-v5 an analytic system; the paper names only two synthetic tasks | [Asked the authors](https://github.com/yumakemore/DAWIN/issues/1) |
-| [TRumut tandem repeat calls](2026/biorxiv-2026.11.23.762899-trumut/) (bioRxiv 2026.11.23.762899) | Stated minimum offset is 8 bp for all calls; deposited tumor-normal and panel calls (30,142) have none at 8–9 bp but 247–904 at 10 bp, while trio calls do | Not yet raised |
+| [TRumut tandem repeat calls](2026/biorxiv-2026.11.23.762899-trumut/) (bioRxiv 2026.11.23.762899) | Stated minimum offset is 8 bp for all calls; deposited tumor-normal and panel calls (30,142) have none at 8–9 bp but 247–904 at 10 bp, while trio calls do | Asked by email |
 
 ## How each audit works
 
