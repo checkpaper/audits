@@ -31,4 +31,4 @@ The script downloads arXiv 2611.36464v1 and checks its hash, quotes the two stat
 
 ## Author response
 
-None yet.
+2026-12-01, [authors on GitHub](https://github.com/NJU-LINK/EmbodiedExploreGym/issues/1#issuecomment-7322383763): some subtask files in the initial release were an earlier annotation version; all affected files and the validation code are now updated. Checked at commit `66c0885`: the 307 files in `subtasks/` contain 1,448 subtasks (2 to 11 per task, mean 4.72) and `check_dataset.py` asserts 1448, matching the paper. `verify.py` checks the earlier commit `e0b23b7`.
