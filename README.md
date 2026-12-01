@@ -160,7 +160,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [LiT](2026/2611.41224-lit/) (arXiv:2611.41224) | Repo: Qwen3-8B TRACE rates "used test OP" (paper: validation); 11 of 21 RL rows in the repo's table differ from Table 4, and with them LiT is not best for Qwen3-8B GRPO | Asked by email |
 | [CoFrGeNet-FNG](2026/2611.26835-cofrgenet-fng/) (arXiv:2611.26835) | All 16 GLUE mean ± SD cells for the new FNG model equal the earlier paper's CoFrGeNet-F; the paper says its CoFrGeNet-F matches them. WNLI means are not five-run averages on 71 items | Authors: [14]'s arXiv "CoFrGeNet-F" is this paper's FNG; GLUE used random splits ([issue](https://github.com/IBM/CoFrNets/issues/5)) |
 | [CeA-BNST alcohol anxiety](2026/biorxiv-2026.11.20.768212-cea-bnst/) (bioRxiv 2026.11.20.768212) | Fig. 2Q F(2,48) = 9.93 printed with p = 0.03 (gives 0.00025); Fig. 1W and 1Y share F(3,56) = 6.03; decay "reduced rate" vs "speeds" | Asked by email |
-| [ESP + ERC protein function](2026/biorxiv-2026.11.30.769728-esp-erc/) (bioRxiv 2026.11.30.769728) | 17,933 mammal genes analysed vs 1,498 of 19,279 not analysed (17,781); ERC clusters 66% + 35% of 3,484 genes with two categories | Asking the author |
+| [ESP + ERC protein function](2026/biorxiv-2026.11.30.769728-esp-erc/) (bioRxiv 2026.11.30.769728) | 17,933 mammal genes analysed vs 1,498 of 19,279 not analysed (17,781); ERC clusters 66% + 35% of 3,484 genes with two categories | Asked by email |
 
 ## How each audit works
 

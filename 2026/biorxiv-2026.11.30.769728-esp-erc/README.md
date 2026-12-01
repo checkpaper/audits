@@ -24,7 +24,7 @@ The script downloads the bioRxiv v1 PDF, checks its hash, quotes each passage an
 
 ## Status
 
-Asking the author, started 2026-12-02.
+Asked the author by email on 2026-12-02.
 
 ## Author response
 
