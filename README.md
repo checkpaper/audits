@@ -159,6 +159,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [MarrBench](2026/2611.38006-marrbench/) (arXiv:2611.38006) | Sec. 4.3: 22,680 steps and 28,131 views over 540 runs; Table 4 means over the same runs give 24,106 and 30,132 | [Asked the authors](https://github.com/OceanMind-Lab/MarrBench/issues/1) |
 | [LiT](2026/2611.41224-lit/) (arXiv:2611.41224) | Repo: Qwen3-8B TRACE rates "used test OP" (paper: validation); 11 of 21 RL rows in the repo's table differ from Table 4, and with them LiT is not best for Qwen3-8B GRPO | Asked by email |
 | [CoFrGeNet-FNG](2026/2611.26835-cofrgenet-fng/) (arXiv:2611.26835) | All 16 GLUE mean ± SD cells for the new FNG model equal the earlier paper's CoFrGeNet-F; the paper says its CoFrGeNet-F matches them. WNLI means are not five-run averages on 71 items | [Asked the authors](https://github.com/IBM/CoFrNets/issues/5) |
+| [CeA-BNST alcohol anxiety](2026/biorxiv-2026.11.20.768212-cea-bnst/) (bioRxiv 2026.11.20.768212) | Fig. 2Q F(2,48) = 9.93 printed with p = 0.03 (gives 0.00025); Fig. 1W and 1Y share F(3,56) = 6.03; decay "reduced rate" vs "speeds" | Asking the authors |
 
 ## How each audit works
 
