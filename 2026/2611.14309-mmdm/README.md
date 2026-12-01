@@ -31,4 +31,6 @@ The script downloads arXiv 2611.14309v1, checks its hash, checks the hash of the
 
 ## Author response
 
-None yet.
+2026-12-01, [first author on GitHub](https://github.com/mmdm-benchmark/mmdm/issues/1#issuecomment-7304684738): selection.json was an internal log removed in the 2026-11-13 cleanup; entropy filtering was tested in an early exploratory stage and is not part of the final pipeline; MMDM is not filtered to favour the authors' models; OpenJev 4B is cited as (Shen, 2026) for double-blind anonymity.
+
+[Follow-up](https://github.com/mmdm-benchmark/mmdm/issues/1#issuecomment-7305642853): selection.json gives 3,985 kept + 1,463 outside the pool = 5,448, the count in the paper and in the current `mmdm.jsonl` (5,448 rows, HF commit 1551e88c); without the step the pool gives 6,463. Asked how the final 5,448 were chosen. The dataset history on Hugging Face now has a single commit, so revision 016dacdf no longer resolves; the copy here is pinned by sha256.
