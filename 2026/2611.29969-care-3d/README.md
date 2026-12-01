@@ -28,4 +28,4 @@ The script downloads arXiv 2611.29969v1 and the three code files at commit `1243
 
 ## Status
 
-Not yet raised with the authors.
+[Asked the authors](https://github.com/xiaoqian-UQ/CARE-3D/issues/1) on 2026-12-01.
