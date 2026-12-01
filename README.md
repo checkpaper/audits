@@ -157,6 +157,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [Polytropos](2026/2611.29355-polytropos/) (arXiv:2611.29355) | All seven Table 9 / App. H case passages occur only in Claude Haiku 4.5 descriptions, a model below the 90% admission bar and not among the five evaluated | Asked by email |
 | [EmbodiedExploreGym](2026/2611.36464-embodiedexploregym/) (arXiv:2611.36464) | Paper: 1,448 subtasks, mean 4.72; released annotations used by the SCR scorer: 1,383, mean 4.50, and the repo check asserts 1,383 | [Asked the authors](https://github.com/NJU-LINK/EmbodiedExploreGym/issues/1) |
 | [MarrBench](2026/2611.38006-marrbench/) (arXiv:2611.38006) | Sec. 4.3: 22,680 steps and 28,131 views over 540 runs; Table 4 means over the same runs give 24,106 and 30,132 | [Asked the authors](https://github.com/OceanMind-Lab/MarrBench/issues/1) |
+| [LiT](2026/2611.41224-lit/) (arXiv:2611.41224) | Repo: Qwen3-8B TRACE rates "used test OP" (paper: validation); 11 of 21 RL rows in the repo's table differ from Table 4, and with them LiT is not best for Qwen3-8B GRPO | Asking the authors |
 
 ## How each audit works
 
