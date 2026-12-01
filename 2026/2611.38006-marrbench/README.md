@@ -27,7 +27,7 @@ The script downloads arXiv 2611.38006v1, checks its hash, quotes the totals, par
 
 ## Status
 
-Asking the authors, started 2026-12-02.
+[Asked the authors](https://github.com/OceanMind-Lab/MarrBench/issues/1) on 2026-12-02, also on [Hugging Face](https://huggingface.co/papers/2611.38006).
 
 ## Author response
 
