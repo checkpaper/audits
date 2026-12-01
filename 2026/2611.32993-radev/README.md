@@ -30,3 +30,5 @@ The script downloads arXiv 2611.32993v1 and the README at the checked commit, ch
 [Asked the authors](https://github.com/juntaoJianggavin/Radev/issues/2) on 2026-11-29.
 
 The authors replied on 2026-11-30: (1) Jev-1.14 is also closed-source, and the 16-point Choice gap is measured against it (69.29 − 53.30 = 15.99); Table 2 will mark closed and open models. (2) "One to two orders of magnitude" refers to the Murphy reliability term (REL), about 13× below Jev-1.14 and 9× below Intern-Decision-4B, not top-label ECE; the wording will be clarified. (3) The OOD count in Sec. 4.2 will be corrected to match the release.
+
+Update 2026-12-01 (reply on the Hugging Face paper page): the OOD count mismatch came from cases that should have been excluded being uploaded by mistake; the authors removed them and updated the release so the counts agree.
