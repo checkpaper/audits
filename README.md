@@ -154,6 +154,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [DAWIN](2026/2611.30025-dawin/) (arXiv:2611.30025) | Released runner never passes a data location, so PhysioNet-2012 and ETH/UCY + JAAD load synthetic fallbacks and Walker2d-v5 an analytic system; the paper names only two synthetic tasks | Authors confirmed synthetic data for these runs; code fixed in v1.0.6, arXiv v3 coming ([issue](https://github.com/yumakemore/DAWIN/issues/1)) |
 | [TRumut tandem repeat calls](2026/biorxiv-2026.11.23.762899-trumut/) (bioRxiv 2026.11.23.762899) | Stated minimum offset is 8 bp for all calls; deposited tumor-normal and panel calls (30,142) have none at 8–9 bp but 247–904 at 10 bp, while trio calls do | Asked by email |
 | [CARE-3D](2026/2611.29969-care-3d/) (arXiv:2611.29969) | Paper: 6 free + 2 coverage rollouts, two least-used tools; released defaults drop to 1 coverage rollout from step 200 (K = 4 too) and draw tools by weighted random choice | Authors: anneal not used in paper runs (log shows 6 + 2); code is the actual selection rule ([issue](https://github.com/xiaoqian-UQ/CARE-3D/issues/1)) |
+| [Polytropos](2026/2611.29355-polytropos/) (arXiv:2611.29355) | All seven Table 9 / App. H case passages occur only in Claude Haiku 4.5 descriptions, a model below the 90% admission bar and not among the five evaluated | Not yet raised |
 
 ## How each audit works
 
