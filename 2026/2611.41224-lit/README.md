@@ -28,7 +28,7 @@ The script downloads arXiv 2611.41224v1 and the three repository files at commit
 
 ## Status
 
-Asking the authors, started 2026-12-02.
+Asked the last author by email on 2026-12-02 (blank issues are disabled on the repository).
 
 ## Author response
 
