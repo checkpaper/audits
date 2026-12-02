@@ -167,6 +167,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [Ant CHC pheromone](2026/biorxiv-2026.11.25.769233-obiroi-chc/) (bioRxiv 2026.11.25.769233) | Table S1 nest B matches N1-N7 of the released data (within 0.004), data has N1-N8 (up to 0.43 off); two scripts read file names not in the repo | Asked by email |
 | [LeanWAM](2026/2612.02077-leanwam/) (arXiv:2612.02077) | Full-depth baseline rows in Tables 1, 2, 4 equal the Fast-WAM paper in 24/24 cells; text says same training steps as LeanWAM (21,700/29,355 vs 20k/30k) | [Asked the authors](https://github.com/Lexie-YU/LeanWAM/issues/3) |
 | [LegoReview](2026/2612.00862-legoreview/) (arXiv:2612.00862) | Sec. 3.1: P0/P1 are 32.4% of references; Table 9 high-priority row gives 171,841 / 558,184 = 30.8% | [Explained by the authors](https://github.com/LegoX/LegoReview/issues/1); 8,840 pre-existing findings excluded from Table 9, which will be updated |
+| [Grid-like signals, virtual navigation](2026/biorxiv-2026.11.23.768598-grid-navigation/) (bioRxiv 2026.11.23.768598) | t(44) = 0.60 printed with p = .146 (.552); F = 0.05 with p = .296 (.825); F = 3.14 with η²p = .210 (.120); same F on two tests with BF10 1.77 and 4.93 | Emailed the corresponding author |
 
 ## How each audit works
 
