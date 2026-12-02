@@ -31,7 +31,7 @@ The script downloads the PDF and the two annotation files at the pinned dataset 
 
 ## Status
 
-[Asked the authors](ISSUE_URL) on 2026-12-02, also on [Hugging Face](https://huggingface.co/papers/2611.37452).
+[Asked the authors](https://github.com/shuyansy/TGR-Reliance/issues/1) on 2026-12-02, also on [Hugging Face](https://huggingface.co/papers/2611.37452).
 
 ## Author response
 

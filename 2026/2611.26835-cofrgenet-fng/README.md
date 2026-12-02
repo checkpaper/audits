@@ -34,3 +34,5 @@ The script downloads both arXiv versions, checks their hashes, quotes the claims
 ## Author response
 
 2026-12-01, [author on GitHub](https://github.com/IBM/CoFrNets/issues/5#issuecomment-7325581793): the arXiv version of [14] was updated to the newer architecture, so CoFrGeNet-FNG here is CoFrGeNet-F in the arXiv version of [14], which is why the results are the same; this paper's CoFrGeNet-F is the architecture of the original OpenReview version of [14]. The GLUE evaluations were automated with random percentage-based train/test splits, so test sizes may differ by one or two examples. [We suggested](https://github.com/IBM/CoFrNets/issues/5) noting both in the paper, since Sec. 4.2 says this paper's CoFrGeNet-F matches [14].
+
+2026-12-02, [author on GitHub](https://github.com/IBM/CoFrNets/issues/5#issuecomment-7331771807): thanked us for the suggestion.
