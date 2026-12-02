@@ -166,6 +166,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [ReliaNeedle / EviCe](2026/2611.37452-relianeedle-evice/) (arXiv:2611.37452) | Paper: no EviCe video in ReliaNeedle; release: 90 of 646 needles share a Charades video with EviCe, 25 with the same question and answer; Charades (1,524 samples) not in Table 7 | Asked ([issue](https://github.com/shuyansy/TGR-Reliance/issues/1)) |
 | [Ant CHC pheromone](2026/biorxiv-2026.11.25.769233-obiroi-chc/) (bioRxiv 2026.11.25.769233) | Table S1 nest B matches N1-N7 of the released data (within 0.004), data has N1-N8 (up to 0.43 off); two scripts read file names not in the repo | Asked by email |
 | [LeanWAM](2026/2612.02077-leanwam/) (arXiv:2612.02077) | Full-depth baseline rows in Tables 1, 2, 4 equal the Fast-WAM paper in 24/24 cells; text says same training steps as LeanWAM (21,700/29,355 vs 20k/30k) | [Asked the authors](https://github.com/Lexie-YU/LeanWAM/issues/3) |
+| [LegoReview](2026/2612.00862-legoreview/) (arXiv:2612.00862) | Sec. 3.1: P0/P1 are 32.4% of references; Table 9 high-priority row gives 171,841 / 558,184 = 30.8% | [Asked the authors](https://github.com/LegoX/LegoReview/issues/1) |
 
 ## How each audit works
 

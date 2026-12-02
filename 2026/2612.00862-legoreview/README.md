@@ -27,7 +27,7 @@ The script downloads arXiv 2612.00862v1, checks its hash, quotes the text, parse
 
 ## Status
 
-Not yet sent to the authors.
+[Asked the authors](https://github.com/LegoX/LegoReview/issues/1) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2612.00862).
 
 ## Author response
 
