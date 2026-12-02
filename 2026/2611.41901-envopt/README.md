@@ -28,7 +28,7 @@ The script downloads the arXiv v1 source, checks its hash, reads the comment lin
 
 ## Status
 
-Not yet sent to the authors.
+[Asked the authors](https://github.com/microsoft/EnvOpt/issues/7) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2611.41901).
 
 ## Author response
 
