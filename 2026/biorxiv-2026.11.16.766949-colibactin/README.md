@@ -26,7 +26,7 @@ The script downloads the bioRxiv PDF, checks its hash and quotes each passage.
 
 ## Status
 
-[Asked the authors](ISSUE_URL) on 2026-12-02.
+[Asked the authors](https://github.com/hmarshall14/ChildhoodColibactinExposure/issues/1) on 2026-12-02.
 
 ## Author response
 
