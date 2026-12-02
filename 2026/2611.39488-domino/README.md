@@ -27,7 +27,7 @@ The script downloads arXiv 2611.39488v1, checks its hash, quotes the stated set 
 
 ## Status
 
-Not yet sent to the authors.
+[Asked the authors](https://github.com/CMLab-Korea/arXiv-DOMINO/issues/1) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2611.39488).
 
 ## Author response
 
