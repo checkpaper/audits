@@ -164,6 +164,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [FrontierSD](2026/2611.40408-frontiersd/) (arXiv:2611.40408) | 106/108 Table 1 baseline cells identical to OCSD (arXiv:2608.04788) Table 1, source not named; 4B OPSD WebShop cells exactly +20.0 above the source | Asked |
 | [Childhood colibactin exposure](2026/biorxiv-2026.11.16.766949-colibactin/) (bioRxiv 2026.11.16.766949) | 67 vs 66 colibactin-positive biopsies in consecutive paragraphs; three IBD burden CIs printed upper bound first | Asked ([issue](https://github.com/hmarshall14/ChildhoodColibactinExposure/issues/1)) |
 | [ReliaNeedle / EviCe](2026/2611.37452-relianeedle-evice/) (arXiv:2611.37452) | Paper: no EviCe video in ReliaNeedle; release: 90 of 646 needles share a Charades video with EviCe, 25 with the same question and answer; Charades (1,524 samples) not in Table 7 | Asked ([issue](https://github.com/shuyansy/TGR-Reliance/issues/1)) |
+| [Ant CHC pheromone](2026/biorxiv-2026.11.25.769233-obiroi-chc/) (bioRxiv 2026.11.25.769233) | Table S1 nest B matches N1-N7 of the released data (within 0.004), data has N1-N8 (up to 0.43 off); two scripts read file names not in the repo | Asked by email |
 
 ## How each audit works
 
