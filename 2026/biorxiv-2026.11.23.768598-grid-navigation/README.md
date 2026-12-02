@@ -28,7 +28,7 @@ The script downloads bioRxiv v1, checks its hash, quotes each statistic and reco
 
 ## Status
 
-Emailed the corresponding author on 2026-12-03.
+Emailed the corresponding author on 2026-12-03. No follow-up planned.
 
 ## Author response
 
