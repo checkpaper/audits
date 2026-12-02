@@ -26,4 +26,8 @@ The script downloads arXiv 2611.28194v1, checks its hash, and quotes the four pa
 
 ## Status
 
-[Asked the authors](https://github.com/hep-ex-bench/hep-ex-bench/issues/4) on 2026-11-30.
+[Asked the authors](https://github.com/hep-ex-bench/hep-ex-bench/issues/4) on 2026-11-30. Confirmed by the authors on 2026-12-02; fixed in the next revision.
+
+## Author response
+
+[2026-12-02](https://github.com/hep-ex-bench/hep-ex-bench/issues/4#issuecomment-7354145772), yiyangzha: both confirmed. JetCalib is scored on 32 sealed worlds with 10 timed; the "10" in Sec. 5 was left from an earlier draft and is corrected to 32. The missing-measurement penalty of about 4.5 corresponds to a pull of about 3.16; Sec. 3.2.1 now reads "about 4.5, slightly above that of a pull of 3". Both changes go into the next revision.
