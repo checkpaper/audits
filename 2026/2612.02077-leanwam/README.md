@@ -29,7 +29,7 @@ The script downloads both arXiv versions, checks their hashes, compares the six 
 
 ## Status
 
-Not yet sent to the authors.
+[Asked the authors](https://github.com/Lexie-YU/LeanWAM/issues/3) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2612.02077).
 
 ## Author response
 
