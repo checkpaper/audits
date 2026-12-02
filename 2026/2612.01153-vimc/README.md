@@ -30,7 +30,7 @@ The script downloads arXiv 2612.01153v1, checks its hash, quotes the protocol an
 
 ## Status
 
-Not yet sent to the authors.
+[Asked the authors](https://github.com/Fir-lat/VIMC/issues/1) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2612.01153).
 
 ## Author response
 
