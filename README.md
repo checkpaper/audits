@@ -163,6 +163,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [ESP + ERC protein function](2026/biorxiv-2026.11.30.769728-esp-erc/) (bioRxiv 2026.11.30.769728) | 17,933 mammal genes analysed vs 1,498 of 19,279 not analysed (17,781); ERC clusters 66% + 35% of 3,484 genes with two categories | Asked by email |
 | [FrontierSD](2026/2611.40408-frontiersd/) (arXiv:2611.40408) | 106/108 Table 1 baseline cells identical to OCSD (arXiv:2608.04788) Table 1, source not named; 4B OPSD WebShop cells exactly +20.0 above the source | Asked |
 | [Childhood colibactin exposure](2026/biorxiv-2026.11.16.766949-colibactin/) (bioRxiv 2026.11.16.766949) | 67 vs 66 colibactin-positive biopsies in consecutive paragraphs; three IBD burden CIs printed upper bound first | Asked ([issue](https://github.com/hmarshall14/ChildhoodColibactinExposure/issues/1)) |
+| [ReliaNeedle / EviCe](2026/2611.37452-relianeedle-evice/) (arXiv:2611.37452) | Paper: no EviCe video in ReliaNeedle; release: 90 of 646 needles share a Charades video with EviCe, 25 with the same question and answer; Charades (1,524 samples) not in Table 7 | Asked |
 
 ## How each audit works
 
