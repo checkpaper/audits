@@ -26,4 +26,10 @@ The script downloads arXiv 2611.31466v1, checks its hash, quotes every Table 1 r
 
 ## Status
 
-[Asked the authors](https://github.com/lky-ang/AdProducer/issues/2) on 2026-11-28.
+[Asked the authors](https://github.com/lky-ang/AdProducer/issues/2) on 2026-11-28. The authors replied on 2026-12-02 and will recheck the Veo entries.
+
+## Author response
+
+[2026-12-02](https://github.com/lky-ang/AdProducer/issues/2#issuecomment-7356309017), lky-ang: per-sample scores are a rounded weighted average over evaluation dimensions; regime and overall scores are averages of those, rounded again, so reconstructing the overall from the regime scores can differ. The authors will double-check the Veo entries and standardize the scoring description. On the time span: 1836 is the earliest release year across all briefs and belongs to a Long-tail product; the three categories are not defined by non-overlapping time ranges, which the paper will clarify.
+
+Note: if the overall and regime scores are means of the same rounded per-sample scores, the overall still equals the 122/130/53 weighted mean of the unrounded regime means, so only the final rounding (at most 0.05) separates them. The Veo gaps are 0.13 to 0.31.

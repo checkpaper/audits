@@ -27,8 +27,8 @@ The script downloads arXiv 2612.00862v1, checks its hash, quotes the text, parse
 
 ## Status
 
-[Asked the authors](https://github.com/LegoX/LegoReview/issues/1) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2612.00862).
+[Asked the authors](https://github.com/LegoX/LegoReview/issues/1) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2612.00862). Explained by the authors the same day; Table 9 will be updated.
 
 ## Author response
 
-None yet.
+[2026-12-03](https://github.com/LegoX/LegoReview/issues/1#issuecomment-7355398020), yuanxinliu23: the calculation is correct. Sec. 3.1 counts all 180,681 P0/P1 findings (32.4%); Table 9's high-priority rows exclude 8,840 findings marked pre-existing (issues already present before the PR), leaving 171,841. The scope restriction was not stated. The authors will keep 32.4% and update Table 9's high-priority counts and task counts to include all P0/P1 findings.
