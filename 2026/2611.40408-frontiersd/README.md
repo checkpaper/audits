@@ -31,4 +31,4 @@ The script downloads both PDFs, checks their hashes, reads every mean±SD cell o
 
 ## Author response
 
-None yet.
+2026-12-02, [authors on GitHub](https://github.com/namespace-ERI/FrontierSD/issues/2#issuecomment-7333784814): the ALFWorld and WebShop baseline results were taken from Table 1 of the OCSD paper because the setup is the same, and the source should have been stated. The two Qwen3-4B OPSD WebShop cells are transcription errors; the correct values are 27.8 ± 2.9 and 4.7 ± 0.6. The paper will correct them and attribute the baseline rows to OCSD Table 1. [We thanked them](https://github.com/namespace-ERI/FrontierSD/issues/2#issuecomment-7334128054).

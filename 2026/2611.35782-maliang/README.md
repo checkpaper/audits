@@ -27,3 +27,7 @@ The script downloads arXiv 2611.35782v1, checks its hash, quotes Table S5 and th
 ## Status
 
 [Asked the authors](https://github.com/YeyingLab/MaLiang/issues/1) on 2026-12-01.
+
+## Author response
+
+2026-12-02, [authors on GitHub](https://github.com/YeyingLab/MaLiang/issues/1#issuecomment-7333193879): the "All" row averages 29 edits, not 33. Four of the 21 additions have fewer than 50 visible edit pixels in the last 2 s because the object leaves the view, so their score is undefined and was skipped, while the labels still counted all edits. 13.63% / 69.13% are correct for 17 + 12 = 29 edits. The teacher row is now reported on the same 29 edits (without 12.4 / 12.0 / 11.5%, with 66.3 / 69.5 / 68.8%); conclusions unchanged. The exp4 scripts now report `n` and `n_scored`, `exp4_table_s5.py` rebuilds the table, and arXiv v2 will correct Table S5 and Sec. 4.4. [We thanked them](https://github.com/YeyingLab/MaLiang/issues/1#issuecomment-7334131238).
