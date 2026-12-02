@@ -171,6 +171,7 @@ We check papers people are reading right now: Hugging Face Daily Papers, widely 
 | [VIMC](2026/2612.01153-vimc/) (arXiv:2612.01153) | 8 seeds × 32 episodes: MiniGrid means 56.17, 58.31, 74.07% are not k/256; SDs 4.59 and 12.36 not attainable | [Asked the authors](https://github.com/Fir-lat/VIMC/issues/1) |
 | [DOMINO](2026/2611.39488-domino/) (arXiv:2611.39488) | All 66 Table 1 MB/KRIS means are k/151, also on MagicBrush (528 turns) and PICABench (900 inputs) | [Asked the authors](https://github.com/CMLab-Korea/arXiv-DOMINO/issues/1) |
 | [EnvOpt](2026/2611.41901-envopt/) (arXiv:2611.41901) | Source comments: Fig. 6a 8B dev start replaced (BFCL 42.00 vs supplied 45.83); ACEBench untrained 4B 35.56 vs 41.11 | [Asked the authors](https://github.com/microsoft/EnvOpt/issues/7) |
+| [Hippocampus, threat evasion](2026/biorxiv-2026.11.30.770340-hippocampus-threat/) (bioRxiv 2026.11.30.770340) | Mouse counts 6+10 vs 18 and 6+8 vs 16; Fig. 4e t(6) = −15.5 exceeds the bound (6.7) set by ±4.4/±15.4 over 7 mice; t(6) = 4.43 with p = 2.4e-3 | Emailed the corresponding authors |
 
 ## How each audit works
 
