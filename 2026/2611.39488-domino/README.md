@@ -27,8 +27,10 @@ The script downloads arXiv 2611.39488v1, checks its hash, quotes the stated set 
 
 ## Status
 
-[Asked the authors](https://github.com/CMLab-Korea/arXiv-DOMINO/issues/1) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2611.39488).
+[Asked the authors](https://github.com/CMLab-Korea/arXiv-DOMINO/issues/1) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2611.39488). The authors replied the same day: MagicBrush and PICABench were scored on 151 inputs each; asked how the 151 were selected.
 
 ## Author response
 
-None yet.
+[2026-12-03](https://github.com/CMLab-Korea/arXiv-DOMINO/issues/1#issuecomment-7367606899), oh-gnues-iohc: some baselines (SGEdit and some agent-based methods) did not always return an edited image, so failed inputs were retried, and methods were compared on inputs for which all of them produced an output. The 151 DOMINO-Bench sequences were used as the target evaluation-set size for MagicBrush and PICABench; 528 and 900 are the starting sets before retries and filtering. The authors will expand the evaluation description and report the number of valid scores behind each MB and KRIS mean.
+
+[Follow-up](https://github.com/CMLab-Korea/arXiv-DOMINO/issues/1#issuecomment-7367907760): asked how the 151 items were chosen from the inputs where all methods produced an output, whether the same 151 are used for every method, and for the item IDs.
