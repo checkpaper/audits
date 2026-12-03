@@ -4,6 +4,18 @@ Reproducible consistency checks of influential research papers. Each audit lists
 
 We check papers people are reading right now: Hugging Face Daily Papers, widely covered studies and papers under public discussion. Findings come from [CheckPaper](https://checkpaper.app), an AI paper review tool, and a person verifies every one before it appears here.
 
+## Why
+
+- Readers should be able to see whether a paper's numbers have been checked, and where they disagree.
+- Authors should hear about a mismatch early, while there is still time to fix it before formal publication.
+- Checking published numbers should be routine, so careless or fabricated numbers are harder to pass off.
+
+## How we work
+
+We tell the authors first, on their repository, their Hugging Face paper page or by email. Every finding stays public whether or not they reply, and their replies and corrections are added to the audit. If we got a number wrong, say so on the issue and we will correct the audit.
+
+As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a correction that has been made or promised.
+
 ## Audits
 
 | Paper | Finding | Status |
