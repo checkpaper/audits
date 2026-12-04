@@ -35,8 +35,10 @@ The script downloads arXiv 2612.00589v1, checks its hash, quotes the definitions
 
 ## Status
 
-[Asked the authors](https://github.com/ExplainableML/verve/issues/2) on 2026-12-04, also on [Hugging Face](https://huggingface.co/papers/2612.00589).
+[Asked the authors](https://github.com/ExplainableML/verve/issues/2) on 2026-12-04, also on [Hugging Face](https://huggingface.co/papers/2612.00589). The authors explained the same day: 187 pairs are (yes, yes) after human relabelling; the paper will be clarified.
 
 ## Author response
 
-None yet.
+[2026-12-04](https://github.com/ExplainableML/verve/issues/2#issuecomment-7405309826), sean-xr: VERVE-Binary was human audited and some "no" labels were flipped to "yes", so 187 of the 1,680 pairs are (yes, yes) rather than (yes, no), which breaks the bound. The description of the pairing will be clarified in the next version, and VERVE-Binary will be released.
+
+This accounts for all five rows. With 1,493 GT=no and 1,867 GT=yes questions, paired accuracy is at most (correct GT=no answers + 187) / 1,680: TreeVGR 58.99, DeepEyes 46.96, DeepEyes-V2 20.24, ZwZ 56.01, Vision-OPD 60.12, all at or above the reported values. The GT=no accuracies also become whole counts out of 1,493 (804, 602, 153, 754, 823).
