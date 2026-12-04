@@ -189,6 +189,7 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [VERVE](2026/2612.00589-verve/) (arXiv:2612.00589) | Table 13: five methods have VERVE-Binary paired accuracy above GT=no accuracy (e.g. Vision-OPD 59.46 vs 55.12), which pairs scored by Eq. 2 cannot give | [Asked the authors](https://github.com/ExplainableML/verve/issues/2) |
 | [PaddleOCR-VL-1.8](2026/2612.04209-paddleocr-vl-1.8/) (arXiv:2612.04209) | Table 4 Non-Latin column is the mean of 7 of the 8 non-Latin languages (ZH-CHT left out) in all 25 rows; 91.80 vs 91.13 for PaddleOCR-VL-1.8 | Asked by email |
 | [STLoD-GS](2026/2612.03230-stlod-gs/) (arXiv:2612.03230) | Sec. 9.2: TTD networks add 0.86 MB; full minus w/o TTD storage is 1.3 MB in Tables 1, 3, 4 and 0.7 MB in Table 13 | [Asked the authors](https://github.com/CMLab-Korea/arXiv-STLoD-GS/issues/2) |
+| [Xiphophorus confetti caudal](2026/biorxiv-2026.11.25.769034-xiphophorus-confetti/) (bioRxiv 2026.11.25.769034) | Same Wilcoxon test reported as V = 12 (Results) and V = 7 (Fig. 2 legend); only V = 12 gives p = 0.0171 | Asked by email |
 
 ## How each audit works
 
