@@ -30,8 +30,8 @@ The script downloads arXiv 2612.01153v1, checks its hash, quotes the protocol an
 
 ## Status
 
-[Asked the authors](https://github.com/Fir-lat/VIMC/issues/1) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2612.01153).
+[Asked the authors](https://github.com/Fir-lat/VIMC/issues/1) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2612.01153). The authors replied on 2026-12-04: incomplete logs in five runs; these runs are being repeated.
 
 ## Author response
 
-None yet.
+[2026-12-04](https://github.com/Fir-lat/VIMC/issues/1#issuecomment-7398824501), Fir-lat: each seed runs 32 test instances, and the per-seed success rate divides by the number of completely logged episodes. In the five flagged settings, I/O logging errors left 1–2 seeds with 29–31 complete records (missing 5, 2, 1, 4 and 3 of 256 for Random sampling, VIMC + CLIP, VIMC-Pro + SigLIP 2, VIMC + SigLIP 2 and ICR-RL w/o 95%). The paper does not describe this denominator. The authors are rerunning all seeds of these five settings and will update the numbers in the next arXiv revision.

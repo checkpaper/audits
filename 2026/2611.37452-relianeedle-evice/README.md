@@ -31,8 +31,8 @@ The script downloads the PDF and the two annotation files at the pinned dataset 
 
 ## Status
 
-[Asked the authors](https://github.com/shuyansy/TGR-Reliance/issues/1) on 2026-12-02, also on [Hugging Face](https://huggingface.co/papers/2611.37452).
+[Asked the authors](https://github.com/shuyansy/TGR-Reliance/issues/1) on 2026-12-02, also on [Hugging Face](https://huggingface.co/papers/2611.37452). The authors reproduced the overlap on 2026-12-03 and removed it from the release.
 
 ## Author response
 
-None yet.
+[2026-12-03](https://github.com/shuyansy/TGR-Reliance/issues/1#issuecomment-7379158277), shuyansy: the authors reproduced the numbers. The EviCe release on Hugging Face (a7110126) was exported before the overlap filtering against ReliaNeedle; the training set behind the paper's results is the deduplicated one. Release commit 89e6e950 removes every EviCe sample whose source video is a ReliaNeedle needle: 150 samples over 97 videos, covering 96 needle videos (the 90 found here under the Charades label plus 6 labelled LLaVA-Video-178K). The release now has 20,474 samples over 17,224 videos. The paper will update the deduplication description in App. F.1 and the source list in Table 7.

@@ -28,8 +28,8 @@ The script downloads the arXiv v1 source, checks its hash, reads the comment lin
 
 ## Status
 
-[Asked the authors](https://github.com/microsoft/EnvOpt/issues/7) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2611.41901).
+[Asked the authors](https://github.com/microsoft/EnvOpt/issues/7) on 2026-12-03, also on [Hugging Face](https://huggingface.co/papers/2611.41901). The authors replied on 2026-12-03 and closed the issue.
 
 ## Author response
 
-None yet.
+[2026-12-03](https://github.com/microsoft/EnvOpt/issues/7#issuecomment-7365239477), zisu-t: iteration 0 is the dev-split evaluation of the untrained model, precomputed and reused as initial feedback. The commented-out values came from an early pipeline version that re-evaluated the untrained model instead of loading the precomputed result; the reported runs fixed this, so the Fig. 6a iteration-0 points were changed to the shared reference. The two ACEBench untrained-model values come from separate runs under the same setting; ACEBench-Agent is small, with a run-to-run SD of about 6 pp, so it is reported only as an OOD benchmark and the Qwen3-4B result is read as comparable to the untrained model, not a gain.
