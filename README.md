@@ -184,6 +184,8 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [DOMINO](2026/2611.39488-domino/) (arXiv:2611.39488) | All 66 Table 1 MB/KRIS means are k/151, also on MagicBrush (528 turns) and PICABench (900 inputs) | [Confirmed by the authors](https://github.com/CMLab-Korea/arXiv-DOMINO/issues/1): 151-input subsets after retries and filtering, not described in the paper; random sample shared by all methods, item IDs to be released |
 | [EnvOpt](2026/2611.41901-envopt/) (arXiv:2611.41901) | Source comments: Fig. 6a 8B dev start replaced (BFCL 42.00 vs supplied 45.83); ACEBench untrained 4B 35.56 vs 41.11 | [Explained by the authors](https://github.com/microsoft/EnvOpt/issues/7): iteration 0 reuses a precomputed evaluation; ACEBench run-to-run SD about 6 pp |
 | [Hippocampus, threat evasion](2026/biorxiv-2026.11.30.770340-hippocampus-threat/) (bioRxiv 2026.11.30.770340) | Mouse counts 6+10 vs 18 and 6+8 vs 16; Fig. 4e t(6) = −15.5 exceeds the bound (6.7) set by ±4.4/±15.4 over 7 mice; t(6) = 4.43 with p = 2.4e-3 | Emailed the corresponding authors |
+| [PrevisWorld](2026/2612.02018-previsworld/) (arXiv:2612.02018) | Conclusion gives fidelity 4.01→4.23 and realism 3.98→3.10; Sec. 5 and Table 4 give 3.97→4.17 and 3.95→2.96 | [Asked the authors](https://github.com/PrevisWorld/PrevisWorld/issues/1) |
+| [DriveBlox](2026/2612.04169-driveblox/) (arXiv:2612.04169) | Sec. 4.1 trains on ~12k scenes; App. B counts add up to ~5.4k (8.7k with Human3.6M composites) | [Asked the authors](https://github.com/minseop-kwak/DriveBlox/issues/2) |
 
 ## How each audit works
 
