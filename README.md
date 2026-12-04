@@ -192,6 +192,7 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [Xiphophorus confetti caudal](2026/biorxiv-2026.11.25.769034-xiphophorus-confetti/) (bioRxiv 2026.11.25.769034) | Same Wilcoxon test reported as V = 12 (Results) and V = 7 (Fig. 2 legend); only V = 12 gives p = 0.0171 | Asked by email |
 | [Weber's law and slow noise](2026/biorxiv-2026.12.01.770616-weber-slow-noise/) (bioRxiv 2026.12.01.770616) | 15 participants, but fast noise fits better in 11 (Results) and slow noise is best in 8 (Fig. 4d notes) | Asked by email |
 | [PkV-RF02 giant virus structure](2026/biorxiv-2026.11.16.766480-giant-virus-capsid/) (bioRxiv 2026.11.16.766480) | Fig. 6f: "most" cross-links = 62 of 145, and 93% is not k/62; S357/S366 also written T357/T366 | Asked by email |
+| [ATF4 and DRP1 loss in muscle](2026/biorxiv-2026.11.30.770280-atf4-drp1/) (bioRxiv 2026.11.30.770280) | Fig. 3M is Hspa9/GRP75 in the Results but Hspa5/BiP/GRP78 (already panel H) in the legend | Asked by email |
 
 ## How each audit works
 
