@@ -188,6 +188,7 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [DriveBlox](2026/2612.04169-driveblox/) (arXiv:2612.04169) | Sec. 4.1 trains on ~12k scenes; App. B counts add up to ~5.4k (8.7k with Human3.6M composites) | [Confirmed by the authors](https://github.com/minseop-kwak/DriveBlox/issues/2): final model trained without nuPlan on 2,425 driving scenes + 3,311 composites; fix in next version |
 | [VERVE](2026/2612.00589-verve/) (arXiv:2612.00589) | Table 13: five methods have VERVE-Binary paired accuracy above GT=no accuracy (e.g. Vision-OPD 59.46 vs 55.12), which pairs scored by Eq. 2 cannot give | [Asked the authors](https://github.com/ExplainableML/verve/issues/2) |
 | [PaddleOCR-VL-1.8](2026/2612.04209-paddleocr-vl-1.8/) (arXiv:2612.04209) | Table 4 Non-Latin column is the mean of 7 of the 8 non-Latin languages (ZH-CHT left out) in all 25 rows; 91.80 vs 91.13 for PaddleOCR-VL-1.8 | Asked by email |
+| [STLoD-GS](2026/2612.03230-stlod-gs/) (arXiv:2612.03230) | Sec. 9.2: TTD networks add 0.86 MB; full minus w/o TTD storage is 1.3 MB in Tables 1, 3, 4 and 0.7 MB in Table 13 | [Asked the authors](https://github.com/CMLab-Korea/arXiv-STLoD-GS/issues/2) |
 
 ## How each audit works
 
