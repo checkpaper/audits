@@ -27,8 +27,8 @@ The script downloads arXiv 2612.04169v1, checks its hash, quotes both passages a
 
 ## Status
 
-[Asked the authors](https://github.com/minseop-kwak/DriveBlox/issues/2) on 2026-12-04, also on [Hugging Face](https://huggingface.co/papers/2612.04169).
+[Asked the authors](https://github.com/minseop-kwak/DriveBlox/issues/2) on 2026-12-04, also on [Hugging Face](https://huggingface.co/papers/2612.04169). The authors confirmed the same day; Sec. 4.1 and App. B will be corrected in the next arXiv version.
 
 ## Author response
 
-None yet.
+[2026-12-04](https://github.com/minseop-kwak/DriveBlox/issues/2#issuecomment-7401151271), minseop-kwak: the final model was trained without nuPlan, dropped in later training because of noisy annotations and repeated routes. The ~12k in Sec. 4.1 predates that change, and App. B still lists nuPlan. The final training set is Waymo Open (996), Argoverse 2 (729) and nuScenes train (700), 2,425 driving scenes, plus 3,311 Human3.6M composites (5,736 in total).
