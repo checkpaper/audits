@@ -27,3 +27,7 @@ The script downloads arXiv 2611.12901v1, checks its hash, quotes the passages ab
 ## Status
 
 [Asked the authors](https://github.com/mdlm-steprefine/mdlm-steprefine/issues/1) on 2026-11-27.
+
+## Author response
+
+The authors replied on 2026-12-21: the intended Dream-VL-7B MMHalu baseline is 3.54, as in Table 1. In Table 5 the two Base values (3.47 at L = 256, T = 128 and 3.54 at L = 256, T = 256) were entered in each other's positions; the underlying results are unchanged. The Fig. 2(c) experiment was run on top of low-confidence remasking with StepRefine, so its reference bars are the StepRefine results from Table 1.

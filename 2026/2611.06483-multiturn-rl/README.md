@@ -33,4 +33,4 @@ The script downloads the v1 PDF and the v1 source archive, checks both hashes, p
 
 ## Author response
 
-None yet.
+The issue was closed as not planned on 2026-12-19, without a comment.

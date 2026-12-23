@@ -39,4 +39,4 @@ The script downloads arXiv 2612.03230v1, checks its hash, quotes the stated size
 
 ## Author response
 
-None yet.
+The authors replied on 2026-12-08: the table-generation script added the Child Generator (about 0.455 MB) a second time in Tables 1, 3 and 4, although the evaluation code already counted it. Corrected full-model sizes are 53.2 MB (Table 1), 40.7 MB (Table 3) and 54.7 MB (Table 4, row a3). Table 12 sizes counted from the checkpoints are 44.50 / 45.36 MB. The DyCheck runs in Table 13 used a different stored representation for temporal relocation, so their TTD overhead (0.75 MB on average) differs from the 0.86 MB in Sec. 9.2. Reconstruction scores and rankings do not change; the next arXiv revision will remeasure storage with one procedure and explain it.

@@ -28,3 +28,7 @@ The script downloads arXiv 2611.14516v1, checks its hash, quotes the passages an
 ## Status
 
 [Asked the authors](https://github.com/alexshtf/torchcurves/issues/71) on 2026-11-21.
+
+## Author response
+
+The author replied on 2026-12-11: all three observations are correct. The coefficient count is |knots| − degree − 1, at most degree + 1 basis functions are non-zero at any point, and the benchmark used 32 input features as in the Figure 4 caption; the implementation already does this. The statements will be corrected in the next arXiv revision; the reported measurements are unaffected.

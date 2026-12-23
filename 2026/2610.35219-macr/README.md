@@ -30,4 +30,4 @@ Contacting the authors, started 2026-11-15. Asked in [the MACR repository](https
 
 ## Author response
 
-None yet.
+The issue was closed as completed on 2026-12-14, without a comment.

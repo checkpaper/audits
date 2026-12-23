@@ -29,4 +29,4 @@ The script downloads arXiv 2612.02018v1, checks its hash, quotes Sec. 5 and the 
 
 ## Author response
 
-None yet.
+The authors replied on 2026-12-10: the four values in the v1 Conclusion came from an earlier evaluation on 108 tasks and were not updated with the 205-task results. They confirmed the check: across the six backends, fidelity goes 3.97 → 4.11 → 4.17 and Perceptual Realism 3.95 → 3.53 → 2.96 from L1 to L3. The Conclusion is corrected in [arXiv v2](https://arxiv.org/abs/2612.02018).

@@ -39,3 +39,7 @@ The script downloads arXiv 2611.37854v1, checks its hash, quotes the definitions
 ## Status
 
 [Asked the authors](https://github.com/GalaxyGeneralRobotics/ALV/issues/1) on 2026-12-01.
+
+## Author response
+
+The authors replied on 2026-12-07: the finding is correct; Table 2(b) and Table 3 come from different runs, which should have been labelled, and they will label them in future versions.

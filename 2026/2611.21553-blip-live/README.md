@@ -27,3 +27,7 @@ The script downloads arXiv 2611.21553v1, checks its hash, quotes the passages ab
 ## Status
 
 [Asked the authors](https://github.com/SalesforceAIResearch/BLIPLive/issues/2) on 2026-11-27.
+
+## Author response
+
+The authors replied on 2026-12-07: Table A.10 has a real error that will be fixed in the next version. Their four model rows were evaluated on the full StreamingBench PO set (250 questions from 50 videos, five per video), while the leaderboard baselines came from the public subset (50 videos, 51 questions); they are updating the baseline comparisons.

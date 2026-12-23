@@ -35,3 +35,7 @@ The script downloads arXiv 2611.35786v1, checks its hash, quotes every OSWorld-G
 ## Status
 
 [Asked the authors](https://github.com/XD111ds/GUI-JEV-REPO/issues/2) on 2026-12-01.
+
+## Author response
+
+The authors replied on 2026-12-15 (on [#2](https://github.com/XD111ds/GUI-JEV-REPO/issues/2) and [#3](https://github.com/XD111ds/GUI-JEV-REPO/issues/3)): the reported OSWorld-G scores are corrected in the updated version of the paper.
