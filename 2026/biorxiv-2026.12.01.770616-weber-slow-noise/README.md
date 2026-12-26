@@ -27,4 +27,4 @@ Emailed the corresponding authors (Shavina, Mante) on 2026-12-04.
 
 ## Author response
 
-None yet.
+2026-12-04, Victoria Shavina by email: the count in the Fig. 4d notes (p. 43) should be 4, not 8, which agrees with the 11 of 15 in the Results. It will be corrected in the next version.
