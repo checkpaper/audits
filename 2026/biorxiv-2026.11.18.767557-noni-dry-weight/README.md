@@ -36,4 +36,4 @@ Asked the corresponding authors by email on 2026-12-28.
 
 ## Author response
 
-None yet.
+2026-12-28, Richard Benton by email: thanks for catching this; it will be corrected in a revised version.
