@@ -202,6 +202,7 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [Tomato pollen heat-stress phenotyping](2026/biorxiv-2026.11.19.767983-tomato-pollen-frames/) (bioRxiv 2026.11.19.767983) | Images "every two minutes for two hours" (p. 14) give 61 frames; p. 17 gives 83 and 66 frames per series from two cameras at different frame rates | Asked by email |
 | [dvb gene cluster for delta-valerobetaine](2026/biorxiv-2026.12.18.775298-dvb-gene-count/) (bioRxiv 2026.12.18.775298) | "six genes ... dvbABCDEF", but the next sentence lists 1 + 1 + 1 + 4 + 1 = 8 (regulator, transporter, dehydrogenase, four OFOR subunits, CoA ligase) | Asked by email |
 | [editha, label digitisation with vision-language models](2026/biorxiv-2026.12.21.775822-editha-citation/) (bioRxiv 2026.12.21.775822) | Section 2.3 cites "Ultralytics, 2024d"; the reference list has only 2024a and 2024b, and 2024b is never cited | Asked by email |
+| [Sex-specific hormesis in D. sechellia](2026/biorxiv-2026.11.18.767557-noni-dry-weight/) (bioRxiv 2026.11.18.767557) | Results: noni raised wet and dry weight "in females but not males"; Fig. 3B marks male dry weight 0.231 vs 0.195 mg/fly with ✱ (P < 0.05) | Asked by email |
 
 ## How each audit works
 
