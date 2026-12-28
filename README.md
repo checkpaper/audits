@@ -198,6 +198,7 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [Movement and timing in adult ADHD](2026/biorxiv-2026.12.11.773368-adhd-movement-timing/) (bioRxiv 2026.12.11.773368) | Corrective-COM test U = 66.5 gives p ≈ 0.0003, not 0.071; η2p 0.361 vs 0.183 from F(2.437, 90.154) = 8.302; SE 9.64e-5 vs CI-implied 9.7e-4; Fig. 4 legend "significantly larger" vs p = 0.053 | Asked by email |
 | [Cnidophage single-cell atlas in Berghia stephanieae](2026/biorxiv-2026.12.18.774921-berghia-cnidophage/) (bioRxiv 2026.12.18.774921) | Hmcn2 and ManC carry different LOC IDs in the text and the figure legends; Fig. 2A is bsILN8B in the legend, bsILN8A in the Methods; four Methods citation numbers point to other references | Asked by email |
 | [2,4-DTBP immaturity cue in Bactrocera dorsalis](2026/biorxiv-2026.12.15.774379-bdorsalis-dtbp/) (bioRxiv 2026.12.15.774379) | Methods vs legends: two-trap males 10-15 d vs 9 d old; qRT-PCR 3 replicates vs n = 4; injection mix 300/300 ng/μL Cas9 protein/sgRNA vs 300/450 Cas9 plasmid/sgRNA | Asked by email |
+| [NEO prediction from DRT2 neoRNA templates](2026/biorxiv-2026.12.18.775384-drt2-neo/) (bioRxiv 2026.12.18.775384) | "Of these, 93.7% (n = 1,856)" of 1,873 templates is 99.1%; 1,856 of all 1,978 is 93.8% | Asked by email |
 
 ## How each audit works
 
