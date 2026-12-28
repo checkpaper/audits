@@ -199,6 +199,9 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [Cnidophage single-cell atlas in Berghia stephanieae](2026/biorxiv-2026.12.18.774921-berghia-cnidophage/) (bioRxiv 2026.12.18.774921) | Hmcn2 and ManC carry different LOC IDs in the text and the figure legends; Fig. 2A is bsILN8B in the legend, bsILN8A in the Methods; four Methods citation numbers point to other references | Asked by email |
 | [2,4-DTBP immaturity cue in Bactrocera dorsalis](2026/biorxiv-2026.12.15.774379-bdorsalis-dtbp/) (bioRxiv 2026.12.15.774379) | Methods vs legends: two-trap males 10-15 d vs 9 d old; qRT-PCR 3 replicates vs n = 4; injection mix 300/300 ng/μL Cas9 protein/sgRNA vs 300/450 Cas9 plasmid/sgRNA | Asked by email |
 | [NEO prediction from DRT2 neoRNA templates](2026/biorxiv-2026.12.18.775384-drt2-neo/) (bioRxiv 2026.12.18.775384) | "Of these, 93.7% (n = 1,856)" of 1,873 templates is 99.1%; 1,856 of all 1,978 is 93.8% | Asked by email |
+| [Tomato pollen heat-stress phenotyping](2026/biorxiv-2026.11.19.767983-tomato-pollen-frames/) (bioRxiv 2026.11.19.767983) | Images "every two minutes for two hours" (p. 14) give 61 frames; p. 17 gives 83 and 66 frames per series from two cameras at different frame rates | Asked by email |
+| [dvb gene cluster for delta-valerobetaine](2026/biorxiv-2026.12.18.775298-dvb-gene-count/) (bioRxiv 2026.12.18.775298) | "six genes ... dvbABCDEF", but the next sentence lists 1 + 1 + 1 + 4 + 1 = 8 (regulator, transporter, dehydrogenase, four OFOR subunits, CoA ligase) | Asked by email |
+| [editha, label digitisation with vision-language models](2026/biorxiv-2026.12.21.775822-editha-citation/) (bioRxiv 2026.12.21.775822) | Section 2.3 cites "Ultralytics, 2024d"; the reference list has only 2024a and 2024b, and 2024b is never cited | Asked by email |
 
 ## How each audit works
 
