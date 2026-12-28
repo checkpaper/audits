@@ -4,7 +4,7 @@ The sentence that introduces the dvb cluster gives six genes, and the next sente
 
 ## Paper
 
-- Title: Discovery of a biosynthetic pathway for metabolic disease-associated delta-valerobetaine by gut bacteria
+- Title: Discovery of a biosynthetic pathway for metabolic disease-associated delta-valerobetaine by anaerobic human gut bacteria
 - bioRxiv: [10.64898/2026.12.18.775298v1](https://www.biorxiv.org/content/10.64898/2026.12.18.775298v1) (the version checked, sha256 `1b40a884…722b3`)
 - CheckPaper report: [checkpaper.app/r/edn5dmd7ry](https://checkpaper.app/r/edn5dmd7ry)
 

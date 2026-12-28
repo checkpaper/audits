@@ -1,5 +1,6 @@
 """Reproduce the check on Syberg, Hall et al., "Discovery of a biosynthetic pathway for metabolic disease-associated
-delta-valerobetaine by gut bacteria", bioRxiv 10.64898/2026.12.18.775298 (v1).
+delta-valerobetaine by anaerobic human gut bacteria",
+bioRxiv 10.64898/2026.12.18.775298 (v1).
 
 Counts the genes named in the sentence that introduces the dvb cluster (Results, p. 12).
 Run: python verify.py
