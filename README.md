@@ -194,6 +194,7 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [PkV-RF02 giant virus structure](2026/biorxiv-2026.11.16.766480-giant-virus-capsid/) (bioRxiv 2026.11.16.766480) | Fig. 6f: "most" cross-links = 62 of 145, and 93% is not k/62; S357/S366 also written T357/T366 | Asked by email |
 | [ATF4 and DRP1 loss in muscle](2026/biorxiv-2026.11.30.770280-atf4-drp1/) (bioRxiv 2026.11.30.770280) | Fig. 3M is Hspa9/GRP75 in the Results but Hspa5/BiP/GRP78 (already panel H) in the legend | Asked by email |
 | [Partially selfing autotetraploids, IBD model](2026/biorxiv-2026.12.18.775368-autotetraploid-ibd/) (bioRxiv 2026.12.18.775368) | Supplement Section 1: A8,19 printed with two values; rows 8 and 9 of the transition matrix A sum to 1 − s(1−α)/12 and 1 − sα/2, not 1 | Asked by email |
+| [SL-TMT-PELSA limited proteolysis pipeline](2026/biorxiv-2026.12.07.771435-pelsa-ripk1/) (bioRxiv 2026.12.07.771435) | Necrostatin-2: 15 RIPK1 hits at 100 nM (p. 4), but only the 13 kinase-domain RIPK1 peptides changed at any dose (p. 6) | Asked by email |
 
 ## How each audit works
 
