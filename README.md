@@ -195,6 +195,7 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [ATF4 and DRP1 loss in muscle](2026/biorxiv-2026.11.30.770280-atf4-drp1/) (bioRxiv 2026.11.30.770280) | Fig. 3M is Hspa9/GRP75 in the Results but Hspa5/BiP/GRP78 (already panel H) in the legend | Asked by email |
 | [Partially selfing autotetraploids, IBD model](2026/biorxiv-2026.12.18.775368-autotetraploid-ibd/) (bioRxiv 2026.12.18.775368) | Supplement Section 1: A8,19 printed with two values; rows 8 and 9 of the transition matrix A sum to 1 − s(1−α)/12 and 1 − sα/2, not 1 | Asked by email |
 | [SL-TMT-PELSA limited proteolysis pipeline](2026/biorxiv-2026.12.07.771435-pelsa-ripk1/) (bioRxiv 2026.12.07.771435) | Necrostatin-2: 15 RIPK1 hits at 100 nM (p. 4), but only the 13 kinase-domain RIPK1 peptides changed at any dose (p. 6) | Asked by email |
+| [Movement and timing in adult ADHD](2026/biorxiv-2026.12.11.773368-adhd-movement-timing/) (bioRxiv 2026.12.11.773368) | Corrective-COM test U = 66.5 gives p ≈ 0.0003, not 0.071; η2p 0.361 vs 0.183 from F(2.437, 90.154) = 8.302; SE 9.64e-5 vs CI-implied 9.7e-4; Fig. 4 legend "significantly larger" vs p = 0.053 | Asked by email |
 
 ## How each audit works
 
