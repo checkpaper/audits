@@ -31,4 +31,4 @@ Asked the corresponding author by email on 2026-12-26.
 
 ## Author response
 
-None yet.
+2026-12-29, John Wakeley by email: both are typos. The suggested fix (A8,18 in place of the first A8,19, and A9,19 = sα/2) is correct and matches autotetraploidIBDmarg.nb. It will be corrected in the next version.
