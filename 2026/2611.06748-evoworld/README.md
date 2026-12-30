@@ -37,4 +37,16 @@ The script downloads arXiv 2611.06748v1, checks its hash, quotes the protocol an
 
 ## Status
 
-[Asked the authors](https://github.com/Tommy-Bie/EvoWorld/issues/1) on 2026-11-27.
+Explained. The authors replied on 2026-12-30: Subject Consistency in v1 was averaged only over the cases where the subject reappears, not over all 120, and 83.9 is a typo for 83.8. The revised arXiv version will report both aggregations. Asked in [the EvoWorld repository](https://github.com/Tommy-Bie/EvoWorld/issues/1) on 2026-11-27.
+
+## Author response
+
+2026-12-30, Tommy-Bie (repository owner), in [the issue](https://github.com/Tommy-Bie/EvoWorld/issues/1):
+
+> Thank you for your careful reading.
+>
+> The discrepancy in Subject Consistency mainly arose from an update to our evaluation protocol. Initially, we adopted a conditional aggregation scheme, under which Subject Consistency is averaged only over cases where the subject reappears and its identity can be assessed. We later realized that this scheme alone may overestimate a model’s overall capability. We therefore introduced an all-case aggregation scheme, under which missing identity scores are treated as zero and the metric is averaged over all 120 cases. We apologize for not making this distinction clear in the previous version of our paper. YUME-1.5 was evaluated later using this updated scheme. Taking LingBot-World as an example, 117 out of 120 cases have valid Subject Consistency scores, with a cumulative score of 102.5. The conditional average is therefore 102.5/117 = 87.6%, whereas the all-case average is 102.5/120 = 85.4%. Regarding the Reaction Quality of Stage 1 + IAA in Table 2, the reported value of 83.9% was a typo and should be 83.8%.
+>
+> The above clarifications do not affect the Core Task Success scores or any of the main conclusions of EvoWorld. We sincerely appreciate your valuable feedback. In the revised arXiv version, we will explicitly report both conditional and all-case Subject Consistency scores and clarify their respective aggregation protocols.
+
+The numbers check out: 102.5/117 = 87.61% and 102.5/120 = 85.42%; 83.8 is 201/240 = 83.75% rounded. Each of the six Subject Consistency values fits a three-level mean over fewer than 120 cases (for example 117 for LingBot-World), as a conditional average would.
