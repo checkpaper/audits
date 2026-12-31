@@ -210,6 +210,7 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [Empathic pain and brain–body state matching in mice](2026/biorxiv-2026.12.11.773035-empathic-pain-concordance/) (bioRxiv 2026.12.11.773035) | Fig. 3n,o: caption ρ = 0.68 at 4h, Results r = 0.86; at 0h Lin's CCC 0.96 exceeds ρ = 0.88, impossible for the Pearson r named in the Methods; Kenward-Roger (caption) vs Satterthwaite (Methods) | Asked by email |
 | [Bipolar disorder and education, genetic and sibling designs](2026/medrxiv-2026.11.13.26368023-bipolar-education/) (medRxiv 2026.11.13.26368023) | Table 1: females 36,368 of 74,104 printed as 48.08% (49.08%); p. 13 formula "((1/HR) – 1 * 100)" for the 19% should be ((1/HR) − 1) × 100 | Asked by email |
 | [Arabidopsis TN3 and distal immunity](2026/biorxiv-2026.12.14.773886-tn3-methods-legends/) (bioRxiv 2026.12.14.773886) | Helper-NLR mutant "a3n2" (Results) vs "a2n3" (Ext. Data Fig. 7 caption, which also labels two panels b); Ext. Data Fig. 6c elicitor 1 µM (Methods) vs 0.5 µM (caption); Hpa Noco2 scored at six days (Methods) vs 7 days (Fig. 3d, 4e); PeX donor OD600 0.01 (Methods) vs 0.0005 (Fig. 5a) | Asked by email |
+| [Combination antibiotics and costly resistance in P. aeruginosa](2026/biorxiv-2026.12.14.773870-pseudomonas-combination-stats/) (bioRxiv 2026.12.14.773870) | PA14 growth ANOVA: F(1,14) = 16.214 gives P = 1.25e-3, printed 2.22e-3; per-clone means imply 192 mutations, spectrum 92 + 68 + 21 = 181; parS mexR 95% CI 0.905–1.002 includes 1 but Holm P = 0.027 | Asked by email |
 
 ## How each audit works
 
