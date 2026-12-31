@@ -209,6 +209,7 @@ As of 2026-12-03: 164 audits; the authors responded to 73, and 37 led to a corre
 | [Persistent commensal E. coli in one adult](2026/biorxiv-2026.11.09.765220-ecoli-sample16-resistance/) (bioRxiv 2026.11.09.765220) | Sample 16: Results 55/100 resistant and 45 sensitive, Table S1 resistant 24-S8R 45.0% and sensitive 24-S8 55.0%; chromosomes "4.71 - 4.89 Mbp", but 24-R3 is 4,970,131 bp in Table 1 | Asked by email |
 | [Empathic pain and brain–body state matching in mice](2026/biorxiv-2026.12.11.773035-empathic-pain-concordance/) (bioRxiv 2026.12.11.773035) | Fig. 3n,o: caption ρ = 0.68 at 4h, Results r = 0.86; at 0h Lin's CCC 0.96 exceeds ρ = 0.88, impossible for the Pearson r named in the Methods; Kenward-Roger (caption) vs Satterthwaite (Methods) | Asked by email |
 | [Bipolar disorder and education, genetic and sibling designs](2026/medrxiv-2026.11.13.26368023-bipolar-education/) (medRxiv 2026.11.13.26368023) | Table 1: females 36,368 of 74,104 printed as 48.08% (49.08%); p. 13 formula "((1/HR) – 1 * 100)" for the 19% should be ((1/HR) − 1) × 100 | Asked by email |
+| [Arabidopsis TN3 and distal immunity](2026/biorxiv-2026.12.14.773886-tn3-methods-legends/) (bioRxiv 2026.12.14.773886) | Helper-NLR mutant "a3n2" (Results) vs "a2n3" (Ext. Data Fig. 7 caption, which also labels two panels b); Ext. Data Fig. 6c elicitor 1 µM (Methods) vs 0.5 µM (caption); Hpa Noco2 scored at six days (Methods) vs 7 days (Fig. 3d, 4e); PeX donor OD600 0.01 (Methods) vs 0.0005 (Fig. 5a) | Asked by email |
 
 ## How each audit works
 
