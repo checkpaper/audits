@@ -33,8 +33,16 @@ The script downloads arXiv 2611.16217v1, checks its hash, finds every quoted row
 
 ## Status
 
-[Asked the authors](https://github.com/KevinHuge/WorldDraft/issues/1) on 2026-11-23.
+Asked in [the WorldDraft repository](https://github.com/KevinHuge/WorldDraft/issues/1) on 2026-11-23; the authors replied and closed the issue on 2027-01-01. The reply does not say how the Table 2 rows were produced; the rerun videos are public, but no scores for them have been released yet.
 
 ## Author response
 
-None yet.
+2027-01-01, Harold Chen ([HaroldChen19](https://github.com/HaroldChen19)), in [the issue](https://github.com/KevinHuge/WorldDraft/issues/1):
+
+> Happy New Year! Thanks for your careful review, and sorry for the late reply. We haven't been checking issues regularly, and we only noticed yours this week.
+>
+> We've been looking into whether our metric design, the number of evaluation cases, or the use of the same base model across variants could help explain this pattern. Since the original evaluation videos are no longer accessible, we recently reran both Primer and Text PE on MiniMax-H3 and OmniWeaving across all 432 cases. We've shared the [newly generated videos](https://huggingface.co/datasets/Harold328/worlddraft_primer) and the [Primer code](https://github.com/KevinHuge/WorldDraft/tree/main/Primer) for independent evaluation. We'll also share the videos from our ablation studies soon.
+>
+> Thanks again for bringing this to our attention!
+
+As of 2027-01-01, the dataset [Harold328/worlddraft_primer](https://huggingface.co/datasets/Harold328/worlddraft_primer) holds 1,728 videos, 432 for each of MiniMax-H3 and OmniWeaving with WorldDraft-Primer and with Text PE, and the repository has a `Primer/` directory (commit of 2027-01-01). These are new generations, not the videos behind Table 2, so scoring them tests whether the method's gains reproduce, not how the Table 2 values were obtained.
