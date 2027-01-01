@@ -25,4 +25,12 @@ The script downloads arXiv 2611.06728v1, checks its hash, parses Table 1 and tes
 
 ## Status
 
-[Asked the authors](https://github.com/XD111ds/turn-wise-rl/issues/1) on 2026-11-27.
+Fixed in [arXiv v2](https://arxiv.org/abs/2611.06728v2). Asked in [the TurnWise repository](https://github.com/XD111ds/turn-wise-rl/issues/1) on 2026-11-27; the authors replied and closed the issue on 2027-01-01.
+
+## Author response
+
+2027-01-01, XD111ds (repository owner), in [the issue](https://github.com/XD111ds/turn-wise-rl/issues/1):
+
+> Hi @Victor9467, thanks for pointing this out! We have corrected it in [arXiv v2](https://arxiv.org/pdf/2611.06728v2#page=8). We appreciate your careful review!
+
+In v2 (sha256 `bf4634b0…e2de4`), Table 1 gives the Qwen2.5-VL-3B + TurnWise row as Real-Time 75.84, Proactive 23.20 and average 49.52 (v1: 75.85, 23.00, 49.43). 23.20 is 58/250, so all twelve Proactive values are now k/250; 49.52 = (75.84 + 23.20)/2, and the 3B delta, +0.78 = 49.52 - 48.74, is consistent with it. `verify.py` still checks v1, the version the finding refers to.
